@@ -21,7 +21,7 @@
   height: 20vh;
 }
 .paragrapheArgumenté{
-  margin:10vh 6vh;
+  margin:5vh 6vh;
   font-size: 3vh;
   color: gold;
 }
@@ -50,4 +50,33 @@
   background-position: center 25%;
   background-repeat: no-repeat;
   background-size: 90%;
+  animation: anim infinite 1s alternate; 
+}
+.contour{
+  background-color: #243B64;
+  border-radius: 10px;
+  border: 3px groove #FADADD;
+}
+@keyframes anim{
+  100%{
+    scale: 1.1;
+  }
+}
+.pereNoelGif{
+  height: 10vh;
+  width: auto;
+  animation: marche 5s linear infinite;
+}
+@keyframes marche{
+  50%{
+    translate: 41vh;
+    transform:scaleX(1);
+  }
+  51%{
+    transform:scaleX(-1);
+  }
+  100%{
+    transform:scaleX(-1);
+    translate: 0vh;
+}
 }
